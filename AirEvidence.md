@@ -8,3 +8,4 @@ Welcome to the AirEvidence wiki!
   * Bob is scared of GDPR, so there must be by law timeout to erase records.  
 * Bob want to [modify people records]
 * Bob want [send url] to fill people.
+* Bob want all data secured!
