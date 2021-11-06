@@ -1,5 +1,10 @@
 Welcome to the AirEvidence wiki!
 
+There are some users:
+* **Bob** - accomodation operator, which wants to have simplier life
+* **Erik** - visitor
+* **Municipality** - sometimes wants reports of accomodated users
+
 # Bob's user stories
 
 * Bob want to [create event]
